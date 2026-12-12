@@ -160,3 +160,10 @@ Ton coin pour réviser. À chaque séance, j'ajouterai ici les nouvelles express
 
 - **Sens :** Selon l'envie du moment, sans plan précis.
 - **Exemple :** On choisit le resto au feeling.
+
+## 2026-12-13
+
+### ne pas arrêter de causer de quelqu'un
+
+- **Sens :** Parler de quelqu'un tout le temps, sans arrêt. « Causer de » est une façon familière de dire « parler de ».
+- **Exemple :** Il arrête pas de causer de toi depuis qu'il t'a rencontré.

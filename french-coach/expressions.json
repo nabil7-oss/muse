@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "days": [
     {
       "date": "2026-12-12",
@@ -159,6 +159,16 @@
           "expression": "au feeling",
           "meaning": "Selon l'envie du moment, sans plan précis.",
           "example": "On choisit le resto au feeling."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "expressions": [
+        {
+          "expression": "ne pas arrêter de causer de quelqu'un",
+          "meaning": "Parler de quelqu'un tout le temps, sans arrêt. « Causer de » est une façon familière de dire « parler de ».",
+          "example": "Il arrête pas de causer de toi depuis qu'il t'a rencontré."
         }
       ]
     }
