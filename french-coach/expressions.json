@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-12",
+  "days": [
+    {
+      "date": "2026-12-12",
+      "expressions": [
+        {
+          "expression": "faire une grasse matinée",
+          "meaning": "Dormir tard le matin, pour récupérer.",
+          "example": "Le samedi, je fais une grasse matinée, je me lève vers onze heures."
+        },
+        {
+          "expression": "prendre l'air",
+          "meaning": "Sortir un peu pour respirer et se changer les idées.",
+          "example": "Je vais prendre l'air un petit peu avant mon match."
+        },
+        {
+          "expression": "se poser quelque part",
+          "meaning": "S'asseoir tranquillement quelque part pour se reposer ou discuter.",
+          "example": "Après le foot, on va se poser quelque part pour parler tranquillement."
+        },
+        {
+          "expression": "ça me va",
+          "meaning": "C'est bien pour moi, je suis d'accord.",
+          "example": "Une balade ou un billard, les deux me vont."
+        },
+        {
+          "expression": "faire signe à quelqu'un",
+          "meaning": "Envoyer un message ou prévenir quelqu'un.",
+          "example": "Si tu as un plan aujourd'hui, fais-moi signe."
+        },
+        {
+          "expression": "récupérer",
+          "meaning": "Se reposer pour retrouver de l'énergie.",
+          "example": "La semaine, je dors mal, donc le week-end je récupère."
+        },
+        {
+          "expression": "manger sain",
+          "meaning": "Manger des choses bonnes pour la santé.",
+          "example": "Je préfère manger sain, je n'aime pas trop manger dehors."
+        },
+        {
+          "expression": "ça me parle",
+          "meaning": "Ça me touche, ça me correspond, je comprends très bien.",
+          "example": "Ton histoire de fatigue la semaine, ça me parle."
+        },
+        {
+          "expression": "je suis crevé",
+          "meaning": "Je suis très fatigué. Familier, très courant entre potes et collègues.",
+          "example": "Après le travail, je suis crevé."
+        },
+        {
+          "expression": "t'inquiète",
+          "meaning": "Ne t'inquiète pas. Version familière et courte.",
+          "example": "T'inquiète, je suis là."
+        },
+        {
+          "expression": "ça va le faire",
+          "meaning": "Ça va aller, on va y arriver.",
+          "example": "C'est dur au début, mais ça va le faire."
+        },
+        {
+          "expression": "je te jure",
+          "meaning": "Je te promets, c'est vrai. Pour insister, entre amis.",
+          "example": "Je te jure, j'ai très bien dormi."
+        },
+        {
+          "expression": "comme d'hab",
+          "meaning": "Comme d'habitude, en version familière.",
+          "example": "Je me suis réveillé en pensant à toi, comme d'hab."
+        },
+        {
+          "expression": "du coup",
+          "meaning": "Donc, alors, par conséquent. Très utilisé à l'oral.",
+          "example": "J'étais fatigué, du coup je suis resté à la maison."
+        },
+        {
+          "expression": "en fait",
+          "meaning": "En réalité, pour préciser ou corriger.",
+          "example": "En fait, je préfère une petite balade tranquille."
+        },
+        {
+          "expression": "quand même",
+          "meaning": "Malgré tout, pour insister doucement.",
+          "example": "C'est fatigant, mais c'est quand même bien."
+        },
+        {
+          "expression": "faire les courses",
+          "meaning": "Acheter à manger et ce qu'il faut pour la maison.",
+          "example": "Je vais faire les courses pour la semaine."
+        },
+        {
+          "expression": "il me manque...",
+          "meaning": "Je n'ai pas encore quelque chose dont j'ai besoin.",
+          "example": "Il me manque des poireaux et du quinoa."
+        },
+        {
+          "expression": "faire revenir",
+          "meaning": "Cuire doucement à la poêle.",
+          "example": "Je fais revenir le poulet avec les poireaux."
+        },
+        {
+          "expression": "ça cale bien",
+          "meaning": "Ça remplit bien le ventre.",
+          "example": "La soupe courge-lentilles, ça cale bien."
+        },
+        {
+          "expression": "avoir un petit creux",
+          "meaning": "Avoir un peu faim.",
+          "example": "J'ai un petit creux, je prends une pomme."
+        },
+        {
+          "expression": "faire le ménage",
+          "meaning": "Nettoyer et ranger la maison.",
+          "example": "Aujourd'hui, je dois faire le ménage."
+        },
+        {
+          "expression": "avoir la dalle",
+          "meaning": "Avoir très faim. Familier, entre potes.",
+          "example": "J'ai la dalle, je vais d'abord manger."
+        },
+        {
+          "expression": "avoir la pêche",
+          "meaning": "Avoir de l'énergie, être en forme.",
+          "example": "Après ma grasse matinée, j'ai la pêche."
+        },
+        {
+          "expression": "être partant",
+          "meaning": "Être d'accord pour faire quelque chose.",
+          "example": "Ce soir, je suis partant pour une balade au bord de la Seine."
+        },
+        {
+          "expression": "se balader",
+          "meaning": "Marcher tranquillement, sans but précis.",
+          "example": "On va se balader au bord de la Seine."
+        },
+        {
+          "expression": "retrouver quelqu'un",
+          "meaning": "Aller rejoindre quelqu'un quelque part.",
+          "example": "Je retrouve mon pote à Châtelet."
+        },
+        {
+          "expression": "traîner",
+          "meaning": "Rester quelque part sans se presser, juste profiter.",
+          "example": "On va traîner un moment au bord de la Seine."
+        },
+        {
+          "expression": "manger un bout",
+          "meaning": "Manger quelque chose de simple, sans faire un grand repas.",
+          "example": "Après la balade, on va manger un bout."
+        },
+        {
+          "expression": "sur le moment",
+          "meaning": "Au moment même, sans décider avant.",
+          "example": "On verra sur le moment où on mange."
+        },
+        {
+          "expression": "au feeling",
+          "meaning": "Selon l'envie du moment, sans plan précis.",
+          "example": "On choisit le resto au feeling."
+        }
+      ]
+    }
+  ]
+}
