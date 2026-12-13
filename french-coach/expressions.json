@@ -169,6 +169,16 @@
           "expression": "ne pas arrêter de causer de quelqu'un",
           "meaning": "Parler de quelqu'un tout le temps, sans arrêt. « Causer de » est une façon familière de dire « parler de ».",
           "example": "Il arrête pas de causer de toi depuis qu'il t'a rencontré."
+        },
+        {
+          "expression": "être en plein dans quelque chose",
+          "meaning": "Être en train de faire quelque chose, là, maintenant. S'utilise avec un nom, pas un verbe.",
+          "example": "Je suis en plein dans la vaisselle."
+        },
+        {
+          "expression": "être dans le jus",
+          "meaning": "Être débordé, avoir plein de choses à faire en même temps. Familier.",
+          "example": "Entre la vaisselle et la cuisine, je suis dans le jus."
         }
       ]
     }
