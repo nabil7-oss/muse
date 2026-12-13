@@ -167,3 +167,13 @@ Ton coin pour réviser. À chaque séance, j'ajouterai ici les nouvelles express
 
 - **Sens :** Parler de quelqu'un tout le temps, sans arrêt. « Causer de » est une façon familière de dire « parler de ».
 - **Exemple :** Il arrête pas de causer de toi depuis qu'il t'a rencontré.
+
+### être en plein dans quelque chose
+
+- **Sens :** Être en train de faire quelque chose, là, maintenant. S'utilise avec un nom, pas un verbe.
+- **Exemple :** Je suis en plein dans la vaisselle.
+
+### être dans le jus
+
+- **Sens :** Être débordé, avoir plein de choses à faire en même temps. Familier.
+- **Exemple :** Entre la vaisselle et la cuisine, je suis dans le jus.
