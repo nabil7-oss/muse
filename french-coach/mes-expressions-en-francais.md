@@ -177,3 +177,20 @@ Ton coin pour réviser. À chaque séance, j'ajouterai ici les nouvelles express
 
 - **Sens :** Être débordé, avoir plein de choses à faire en même temps. Familier.
 - **Exemple :** Entre la vaisselle et la cuisine, je suis dans le jus.
+
+## 2026-12-14
+
+### ça cartonne
+
+- **Sens :** Avoir énormément de succès. Familier.
+- **Exemple :** Le nouveau Jumanji, ça cartonne au cinéma.
+
+### ça vaut le détour
+
+- **Sens :** Ça mérite qu'on prenne le temps de le voir ou de le faire.
+- **Exemple :** OSS 117, franchement, ça vaut le détour.
+
+### être sur la même longueur d'onde
+
+- **Sens :** Être d'accord, se comprendre facilement.
+- **Exemple :** Sur les comédies qui font réfléchir, on est sur la même longueur d'onde.

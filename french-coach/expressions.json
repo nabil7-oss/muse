@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "days": [
     {
       "date": "2026-12-12",
@@ -179,6 +179,26 @@
           "expression": "être dans le jus",
           "meaning": "Être débordé, avoir plein de choses à faire en même temps. Familier.",
           "example": "Entre la vaisselle et la cuisine, je suis dans le jus."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "expressions": [
+        {
+          "expression": "ça cartonne",
+          "meaning": "Avoir énormément de succès. Familier.",
+          "example": "Le nouveau Jumanji, ça cartonne au cinéma."
+        },
+        {
+          "expression": "ça vaut le détour",
+          "meaning": "Ça mérite qu'on prenne le temps de le voir ou de le faire.",
+          "example": "OSS 117, franchement, ça vaut le détour."
+        },
+        {
+          "expression": "être sur la même longueur d'onde",
+          "meaning": "Être d'accord, se comprendre facilement.",
+          "example": "Sur les comédies qui font réfléchir, on est sur la même longueur d'onde."
         }
       ]
     }

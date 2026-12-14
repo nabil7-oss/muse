@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "days": [
     {
       "date": "2026-12-13",
@@ -19,6 +19,91 @@
           "said": "Je veux prendre l'omelette maintenant et pour finir le fromage aux herbes.",
           "error": "On finit « avec » quelque chose, et il faut préciser « fromage blanc aux herbes ».",
           "corrected": "Je vais prendre l'omelette maintenant, et pour finir avec le fromage blanc aux herbes, s'il vous plaît."
+        },
+        {
+          "said": "D'ici à partir d'aujourd'hui, tu vas stocker les expressions dans le Markdown sans pusher dans GitHub.",
+          "error": "« D'ici à partir de » mélange deux tournures ; on dit « à partir d'aujourd'hui » ou « dès aujourd'hui », et « pousser sur GitHub » plutôt que « pusher dans GitHub ».",
+          "corrected": "À partir d'aujourd'hui, tu stockes les expressions dans le Markdown, sans les pousser sur GitHub."
+        },
+        {
+          "said": "Non, une carafe d'eau, ça va.",
+          "error": "« Ça va » tout seul sonne comme un refus ou un constat ; pour commander, on dit « je vais prendre » ou « ça me va ».",
+          "corrected": "Je vais prendre une carafe d'eau. / Une carafe d'eau, ça me va."
+        },
+        {
+          "said": "Je suis team dimanche.",
+          "error": "Il manque un mot pour adoucir : on dit « plutôt team » quand on donne son camp dans un débat.",
+          "corrected": "Je suis plutôt team dimanche."
+        },
+        {
+          "said": "Ça devenir le chaos.",
+          "error": "« Devenir » doit être conjugué : « ça devient », pas l'infinitif « devenir ».",
+          "corrected": "Ça devient le chaos."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "corrections": [
+        {
+          "said": "Est-ce que Jumanji est une série de films qui est successful ?",
+          "error": "« Successful » est anglais, et pour des films on dit plutôt « saga ».",
+          "corrected": "Est-ce que Jumanji, c'est une saga de films qui a du succès ?"
+        },
+        {
+          "said": "Naruto ça cartonne au Japon et aussi au monde.",
+          "error": "On ne dit pas « au monde », mais « dans le monde ».",
+          "corrected": "Naruto, ça cartonne au Japon et dans le monde aussi."
+        },
+        {
+          "said": "Il y a déjà le cast qui est très solide et on attend pas des plot twists.",
+          "error": "En français naturel, on dit « casting » et « rebondissements » plutôt que « cast » et « plot twists ».",
+          "corrected": "Le casting est très solide, et on n'attend pas de rebondissements."
+        },
+        {
+          "said": "Je trouve pas qu'il y a un catégorie de comédie.",
+          "error": "« Catégorie » est féminin : « une catégorie », et après « je ne trouve pas que », on utilise le subjonctif.",
+          "corrected": "Je ne trouve pas qu'il y ait vraiment de catégories de comédie."
+        },
+        {
+          "said": "Attendre un film comédien d'apprendre quelque chose, je trouve ça bizarre.",
+          "error": "Un « comédien » est une personne ; pour le film, on dit « comique » ou « une comédie ».",
+          "corrected": "Attendre d'une comédie qu'elle t'apprenne quelque chose, je trouve ça bizarre."
+        },
+        {
+          "said": "Il y a des directeurs qui sont connus pour ça, comme Christopher Nolan.",
+          "error": "Pour un film, on dit « réalisateur », pas « directeur ».",
+          "corrected": "Il y a des réalisateurs connus pour ça, comme Christopher Nolan."
+        },
+        {
+          "said": "Le plaisir du chasseur, c'est plus haut, plus pur.",
+          "error": "On ne dit pas un plaisir « plus haut » ; on dit « plus fort » ou « plus profond ».",
+          "corrected": "Le plaisir du chasseur est plus fort, plus pur."
+        },
+        {
+          "said": "Le temps pour arriver au boulot c'est très long, donc avec le télétravail on minimise ça.",
+          "error": "« Minimiser » est peu naturel ici ; on dit « gagner ce temps » ou « éviter ces trajets ».",
+          "corrected": "Aller au boulot prend beaucoup de temps, donc le télétravail nous fait gagner des heures."
+        },
+        {
+          "said": "On est pas toujours collés l'un de l'autre.",
+          "error": "L'expression correcte est « collés les uns aux autres ».",
+          "corrected": "On n'est pas toujours collés les uns aux autres."
+        },
+        {
+          "said": "On peut se rencontrer dans un after pour récompenser tout ça.",
+          "error": "« Récompenser » ne convient pas ; le mot juste est « compenser ».",
+          "corrected": "On peut se voir en afterwork pour compenser tout ça."
+        },
+        {
+          "said": "On perd moins de heures sur le transport.",
+          "error": "Devant une voyelle, « de » devient « d' » : « moins d'heures ». Et on perd du temps « dans » les transports, pas « sur » le transport.",
+          "corrected": "On perd moins d'heures dans les transports."
+        },
+        {
+          "said": "Ça suffit pour remplacer ces petites moments de contact, et il y a des jours obligatoires pour sur site.",
+          "error": "« Moment » est masculin (« ces petits moments »), et on dit « des jours obligatoires sur site », sans « pour ».",
+          "corrected": "Ça suffit pour remplacer ces petits moments de contact, et il y a des jours obligatoires sur site."
         }
       ]
     }
